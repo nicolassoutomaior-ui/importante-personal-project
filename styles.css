@@ -1,0 +1,38 @@
+body {
+    background-color: #028162;
+    text-align:center;
+    color: #ffffff;
+    margin:0;
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+img {
+
+    width:900px;
+    height:520px;
+    margin-top:30px;
+    margin-bottom:30px;  
+}
+
+h1{
+
+    margin-top:40px;
+}
+.pill{
+    background-color:#20B2AA;
+    width:430px;
+    height:50px;
+    margin-top:50px;
+    border-radius: 25px; /* Metade da altura para efeito pill */
+    display: inline-block;
+    text-align: center;
+    line-height: 50px; /* Centraliza o texto verticalmente */  
+}
+
+.pill-link{
+    text-decoration:none;
+    color:#ffffff;
+}
